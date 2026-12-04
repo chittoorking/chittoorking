@@ -7,6 +7,21 @@ I'm a Data Scientist 🔍📉, Content Creator📸, Mentor👨‍💻 and freela
 </h2> 
 I find joy in the entire process of analyzing complex data and extracting meaningful insights. I thrive on the challenge of uncovering patterns, solving problems, and making data-driven decisions.I love public speaking and do freelancing in data science and engineering as well.
 <br>
+<h3 align="center">🛠️ What I'm building: <a href="https://flukytech.com/">FlukyTech</a></h3>
+
+Free, no-login tools for Indian users. Everything runs in your browser, so your files never leave your device.
+
+- [PDF Adda](https://pdf.flukytech.com/): compress a PDF to 100 KB, merge, split, JPG to PDF, with no upload
+- [FormFit](https://formfit.flukytech.com/): resize photo and signature for SSC, IBPS, UPSC, NEET forms
+- [MaskKaro](https://mask.flukytech.com/): hide Aadhaar, PAN and bank numbers before sharing or pasting into ChatGPT
+- [Typing Adda](https://typing.flukytech.com/): Hindi typing test with Kruti Dev / Remington Gail, SSC and CPCT practice
+- [Mausam Adda](https://weather.flukytech.com/): weather forecast in 12 Indian languages
+- [Khel Adda](https://games.flukytech.com/): free desi games like Ludo, Carrom and Cricket
+- [Kya Hai Ye?](https://draw.flukytech.com/): desi draw-and-guess party game
+- [HisaabKaro](https://split.flukytech.com/): split bills with friends and settle up by UPI
+- [WishKaro](https://wish.flukytech.com/): surprise wish links for birthdays and festivals
+
+<br>
 <h3 align="center">
 💼 Technical Skills
 </h3>
